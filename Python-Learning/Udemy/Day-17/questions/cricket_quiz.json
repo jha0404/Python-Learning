@@ -1,0 +1,2202 @@
+[
+  {
+    "id": 1,
+    "question": "How many players are there in a cricket team on the field?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct_answer": "11"
+  },
+  {
+    "id": 2,
+    "question": "What is the length of a cricket pitch?",
+    "options": [
+      "18 yards",
+      "20 yards",
+      "22 yards",
+      "24 yards"
+    ],
+    "correct_answer": "22 yards"
+  },
+  {
+    "id": 3,
+    "question": "How many runs is a boundary along the ground worth?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "1"
+    ],
+    "correct_answer": "4"
+  },
+  {
+    "id": 4,
+    "question": "How many runs is a six worth?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "id": 5,
+    "question": "What does LBW stand for?",
+    "options": [
+      "Leg Before Wicket",
+      "Long Ball Wide",
+      "Left Bat Wide",
+      "Line Behind Wicket"
+    ],
+    "correct_answer": "Leg Before Wicket"
+  },
+  {
+    "id": 6,
+    "question": "Which country invented cricket?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "South Africa"
+    ],
+    "correct_answer": "England"
+  },
+  {
+    "id": 7,
+    "question": "How many stumps make up a wicket?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_answer": "3"
+  },
+  {
+    "id": 8,
+    "question": "What are the wooden pieces on top of the stumps called?",
+    "options": [
+      "Bails",
+      "Pegs",
+      "Pins",
+      "Caps"
+    ],
+    "correct_answer": "Bails"
+  },
+  {
+    "id": 9,
+    "question": "How many balls are there in a standard over?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "id": 10,
+    "question": "What is a delivery too wide of the batter called?",
+    "options": [
+      "No-ball",
+      "Wide",
+      "Bye",
+      "Leg-bye"
+    ],
+    "correct_answer": "Wide"
+  },
+  {
+    "id": 11,
+    "question": "Who is known as the 'God of Cricket'?",
+    "options": [
+      "Virat Kohli",
+      "Sachin Tendulkar",
+      "MS Dhoni",
+      "Ricky Ponting"
+    ],
+    "correct_answer": "Sachin Tendulkar"
+  },
+  {
+    "id": 12,
+    "question": "Which Indian captain is nicknamed 'Captain Cool'?",
+    "options": [
+      "Rohit Sharma",
+      "Virat Kohli",
+      "MS Dhoni",
+      "Kapil Dev"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 13,
+    "question": "In which year did India win their first Cricket World Cup?",
+    "options": [
+      "1975",
+      "1983",
+      "1987",
+      "2011"
+    ],
+    "correct_answer": "1983"
+  },
+  {
+    "id": 14,
+    "question": "Who captained India in the 1983 World Cup?",
+    "options": [
+      "Sunil Gavaskar",
+      "Kapil Dev",
+      "Ravi Shastri",
+      "Mohinder Amarnath"
+    ],
+    "correct_answer": "Kapil Dev"
+  },
+  {
+    "id": 15,
+    "question": "In which year did India win the World Cup for the second time?",
+    "options": [
+      "2003",
+      "2007",
+      "2011",
+      "2015"
+    ],
+    "correct_answer": "2011"
+  },
+  {
+    "id": 16,
+    "question": "Who captained India in the 2011 World Cup?",
+    "options": [
+      "Sourav Ganguly",
+      "Rahul Dravid",
+      "MS Dhoni",
+      "Virat Kohli"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 17,
+    "question": "Where was the 2011 World Cup final held?",
+    "options": [
+      "Eden Gardens",
+      "Wankhede Stadium",
+      "Lords",
+      "MCG"
+    ],
+    "correct_answer": "Wankhede Stadium"
+  },
+  {
+    "id": 18,
+    "question": "Which country has won the most men's Cricket World Cups?",
+    "options": [
+      "India",
+      "West Indies",
+      "Australia",
+      "England"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 19,
+    "question": "Who won the first Cricket World Cup in 1975?",
+    "options": [
+      "England",
+      "Australia",
+      "West Indies",
+      "India"
+    ],
+    "correct_answer": "West Indies"
+  },
+  {
+    "id": 20,
+    "question": "What is the highest individual score in men's ODI cricket?",
+    "options": [
+      "200*",
+      "264",
+      "183*",
+      "194"
+    ],
+    "correct_answer": "264"
+  },
+  {
+    "id": 21,
+    "question": "Who scored 264 in an ODI innings?",
+    "options": [
+      "Rohit Sharma",
+      "Martin Guptill",
+      "Virender Sehwag",
+      "Chris Gayle"
+    ],
+    "correct_answer": "Rohit Sharma"
+  },
+  {
+    "id": 22,
+    "question": "Who scored the first double century in men's ODIs?",
+    "options": [
+      "Sachin Tendulkar",
+      "Virender Sehwag",
+      "Rohit Sharma",
+      "Chris Gayle"
+    ],
+    "correct_answer": "Sachin Tendulkar"
+  },
+  {
+    "id": 23,
+    "question": "How many international centuries has Sachin Tendulkar scored?",
+    "options": [
+      "49",
+      "51",
+      "100",
+      "82"
+    ],
+    "correct_answer": "100"
+  },
+  {
+    "id": 24,
+    "question": "Which format has a maximum of 50 overs per side?",
+    "options": [
+      "Test",
+      "ODI",
+      "T20",
+      "The Hundred"
+    ],
+    "correct_answer": "ODI"
+  },
+  {
+    "id": 25,
+    "question": "Which format has a maximum of 20 overs per side?",
+    "options": [
+      "Test",
+      "ODI",
+      "T20",
+      "First-class"
+    ],
+    "correct_answer": "T20"
+  },
+  {
+    "id": 26,
+    "question": "What does IPL stand for?",
+    "options": [
+      "Indian Premier League",
+      "International Players League",
+      "India Power League",
+      "Indian Professional League"
+    ],
+    "correct_answer": "Indian Premier League"
+  },
+  {
+    "id": 27,
+    "question": "In which year was the IPL first held?",
+    "options": [
+      "2006",
+      "2007",
+      "2008",
+      "2009"
+    ],
+    "correct_answer": "2008"
+  },
+  {
+    "id": 28,
+    "question": "Which franchise was the first to win 5 IPL titles?",
+    "options": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "correct_answer": "Mumbai Indians"
+  },
+  {
+    "id": 29,
+    "question": "What does MI stand for in the IPL?",
+    "options": [
+      "Mumbai Indians",
+      "Mysore Indians",
+      "Madhya Indians",
+      "Maratha Indians"
+    ],
+    "correct_answer": "Mumbai Indians"
+  },
+  {
+    "id": 30,
+    "question": "What does CSK stand for in the IPL?",
+    "options": [
+      "Chennai Super Kings",
+      "Calcutta Super Kings",
+      "Central Super Kings",
+      "Champion Super Kings"
+    ],
+    "correct_answer": "Chennai Super Kings"
+  },
+  {
+    "id": 31,
+    "question": "Who is known as the 'Universe Boss'?",
+    "options": [
+      "AB de Villiers",
+      "Chris Gayle",
+      "Andre Russell",
+      "Kieron Pollard"
+    ],
+    "correct_answer": "Chris Gayle"
+  },
+  {
+    "id": 32,
+    "question": "Who is nicknamed 'Mr. 360'?",
+    "options": [
+      "Virat Kohli",
+      "AB de Villiers",
+      "Joe Root",
+      "Kane Williamson"
+    ],
+    "correct_answer": "AB de Villiers"
+  },
+  {
+    "id": 33,
+    "question": "Who is known as the 'Wall' of Indian cricket?",
+    "options": [
+      "Sachin Tendulkar",
+      "Rahul Dravid",
+      "VVS Laxman",
+      "Anil Kumble"
+    ],
+    "correct_answer": "Rahul Dravid"
+  },
+  {
+    "id": 34,
+    "question": "Who is nicknamed 'Thala' by fans?",
+    "options": [
+      "Virat Kohli",
+      "Rohit Sharma",
+      "MS Dhoni",
+      "Hardik Pandya"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 35,
+    "question": "Who holds the record for most Test wickets?",
+    "options": [
+      "Shane Warne",
+      "Muttiah Muralitharan",
+      "Anil Kumble",
+      "James Anderson"
+    ],
+    "correct_answer": "Muttiah Muralitharan"
+  },
+  {
+    "id": 36,
+    "question": "How many Test wickets did Muttiah Muralitharan take?",
+    "options": [
+      "708",
+      "800",
+      "799",
+      "734"
+    ],
+    "correct_answer": "800"
+  },
+  {
+    "id": 37,
+    "question": "Who has taken the most wickets in men's ODI cricket?",
+    "options": [
+      "Wasim Akram",
+      "Muttiah Muralitharan",
+      "Glenn McGrath",
+      "Brett Lee"
+    ],
+    "correct_answer": "Muttiah Muralitharan"
+  },
+  {
+    "id": 38,
+    "question": "Who is the highest run-scorer in men's Test cricket?",
+    "options": [
+      "Sachin Tendulkar",
+      "Ricky Ponting",
+      "Jacques Kallis",
+      "Rahul Dravid"
+    ],
+    "correct_answer": "Sachin Tendulkar"
+  },
+  {
+    "id": 39,
+    "question": "Who is the highest run-scorer in men's ODI cricket?",
+    "options": [
+      "Virat Kohli",
+      "Sachin Tendulkar",
+      "Ricky Ponting",
+      "Kumar Sangakkara"
+    ],
+    "correct_answer": "Sachin Tendulkar"
+  },
+  {
+    "id": 40,
+    "question": "Who is often called the 'King of Swing'?",
+    "options": [
+      "Wasim Akram",
+      "Glenn McGrath",
+      "Dale Steyn",
+      "Brett Lee"
+    ],
+    "correct_answer": "Wasim Akram"
+  },
+  {
+    "id": 41,
+    "question": "What is a hat-trick in cricket?",
+    "options": [
+      "Three sixes in a row",
+      "Three wickets in three consecutive balls",
+      "Three centuries in a series",
+      "Three catches in an innings"
+    ],
+    "correct_answer": "Three wickets in three consecutive balls"
+  },
+  {
+    "id": 42,
+    "question": "What is a duck in cricket?",
+    "options": [
+      "Scoring 50 runs",
+      "Getting out for zero",
+      "Hitting a six",
+      "Bowling a maiden"
+    ],
+    "correct_answer": "Getting out for zero"
+  },
+  {
+    "id": 43,
+    "question": "What is a golden duck?",
+    "options": [
+      "Out on the first ball faced",
+      "Out for 100",
+      "Out without facing a ball",
+      "Out for 50"
+    ],
+    "correct_answer": "Out on the first ball faced"
+  },
+  {
+    "id": 44,
+    "question": "What is a maiden over?",
+    "options": [
+      "An over with only wides",
+      "An over with no runs conceded",
+      "An over with a wicket",
+      "An over bowled by a spinner"
+    ],
+    "correct_answer": "An over with no runs conceded"
+  },
+  {
+    "id": 45,
+    "question": "What is a powerplay in limited-overs cricket?",
+    "options": [
+      "A bowling change",
+      "A fielding restriction period",
+      "A batting order change",
+      "A rain rule"
+    ],
+    "correct_answer": "A fielding restriction period"
+  },
+  {
+    "id": 46,
+    "question": "How many bails are placed on a set of stumps?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2"
+  },
+  {
+    "id": 47,
+    "question": "What is cricket's world governing body called?",
+    "options": [
+      "FIFA",
+      "ICC",
+      "BCCI",
+      "IOC"
+    ],
+    "correct_answer": "ICC"
+  },
+  {
+    "id": 48,
+    "question": "What does BCCI stand for?",
+    "options": [
+      "Board of Control for Cricket in India",
+      "British Cricket Council of India",
+      "Bureau of Cricket Control India",
+      "Board of Cricket Clubs in India"
+    ],
+    "correct_answer": "Board of Control for Cricket in India"
+  },
+  {
+    "id": 49,
+    "question": "Which stadium is often called the 'Home of Cricket'?",
+    "options": [
+      "MCG",
+      "Lords",
+      "Eden Gardens",
+      "SCG"
+    ],
+    "correct_answer": "Lords"
+  },
+  {
+    "id": 50,
+    "question": "Lord's cricket ground is located in which city?",
+    "options": [
+      "Manchester",
+      "London",
+      "Leeds",
+      "Birmingham"
+    ],
+    "correct_answer": "London"
+  },
+  {
+    "id": 51,
+    "question": "The Ashes series is played between which two teams?",
+    "options": [
+      "India and Pakistan",
+      "England and Australia",
+      "Australia and New Zealand",
+      "England and South Africa"
+    ],
+    "correct_answer": "England and Australia"
+  },
+  {
+    "id": 52,
+    "question": "Why is the Ashes series called 'The Ashes'?",
+    "options": [
+      "Trophy made of ash wood",
+      "A mock obituary after Australia beat England in 1882",
+      "Played in ash season",
+      "Named after a player"
+    ],
+    "correct_answer": "A mock obituary after Australia beat England in 1882"
+  },
+  {
+    "id": 53,
+    "question": "Who hit six sixes in an over in a T20 World Cup for India?",
+    "options": [
+      "Chris Gayle",
+      "Yuvraj Singh",
+      "AB de Villiers",
+      "Rohit Sharma"
+    ],
+    "correct_answer": "Yuvraj Singh"
+  },
+  {
+    "id": 54,
+    "question": "Against which bowler did Yuvraj Singh hit six sixes in an over?",
+    "options": [
+      "Brett Lee",
+      "Stuart Broad",
+      "Shane Bond",
+      "Lasith Malinga"
+    ],
+    "correct_answer": "Stuart Broad"
+  },
+  {
+    "id": 55,
+    "question": "Who was the first batter to score 10,000 Test runs?",
+    "options": [
+      "Sunil Gavaskar",
+      "Don Bradman",
+      "Sachin Tendulkar",
+      "Allan Border"
+    ],
+    "correct_answer": "Sunil Gavaskar"
+  },
+  {
+    "id": 56,
+    "question": "What is Don Bradman's legendary Test batting average?",
+    "options": [
+      "99.94",
+      "100.00",
+      "96.50",
+      "89.78"
+    ],
+    "correct_answer": "99.94"
+  },
+  {
+    "id": 57,
+    "question": "Which country does Kane Williamson represent?",
+    "options": [
+      "Australia",
+      "England",
+      "New Zealand",
+      "South Africa"
+    ],
+    "correct_answer": "New Zealand"
+  },
+  {
+    "id": 58,
+    "question": "Which country does Babar Azam represent?",
+    "options": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Afghanistan"
+    ],
+    "correct_answer": "Pakistan"
+  },
+  {
+    "id": 59,
+    "question": "Which country does Joe Root represent?",
+    "options": [
+      "Australia",
+      "England",
+      "New Zealand",
+      "Ireland"
+    ],
+    "correct_answer": "England"
+  },
+  {
+    "id": 60,
+    "question": "Which country does Steve Smith represent?",
+    "options": [
+      "England",
+      "Australia",
+      "New Zealand",
+      "South Africa"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 61,
+    "question": "Who is known as 'Boom Boom'?",
+    "options": [
+      "Shahid Afridi",
+      "Wasim Akram",
+      "Shoaib Akhtar",
+      "Inzamam-ul-Haq"
+    ],
+    "correct_answer": "Shahid Afridi"
+  },
+  {
+    "id": 62,
+    "question": "Who was known as the 'Rawalpindi Express'?",
+    "options": [
+      "Wasim Akram",
+      "Waqar Younis",
+      "Shoaib Akhtar",
+      "Mohammad Amir"
+    ],
+    "correct_answer": "Shoaib Akhtar"
+  },
+  {
+    "id": 63,
+    "question": "Which Pakistani fast bowler is famous for extreme pace over 160 km/h?",
+    "options": [
+      "Brett Lee",
+      "Shoaib Akhtar",
+      "Shaun Tait",
+      "Mitchell Starc"
+    ],
+    "correct_answer": "Shoaib Akhtar"
+  },
+  {
+    "id": 64,
+    "question": "A free hit is usually awarded after what?",
+    "options": [
+      "A wide",
+      "A no-ball",
+      "A bye",
+      "A dead ball"
+    ],
+    "correct_answer": "A no-ball"
+  },
+  {
+    "id": 65,
+    "question": "Can a batter be caught out off a free hit?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if it is a spinner",
+      "Only in Tests"
+    ],
+    "correct_answer": "No"
+  },
+  {
+    "id": 66,
+    "question": "What does DRS stand for?",
+    "options": [
+      "Decision Review System",
+      "Direct Run Score",
+      "Dual Referee System",
+      "Daily Ranking System"
+    ],
+    "correct_answer": "Decision Review System"
+  },
+  {
+    "id": 67,
+    "question": "Which technology mainly checks LBW trajectory in DRS?",
+    "options": [
+      "Hot Spot",
+      "Hawk-Eye",
+      "Snickometer",
+      "Spidercam"
+    ],
+    "correct_answer": "Hawk-Eye"
+  },
+  {
+    "id": 68,
+    "question": "What does DLS stand for?",
+    "options": [
+      "Duckworth-Lewis-Stern",
+      "Direct Limited Scoring",
+      "Daily League System",
+      "Dynamic Length System"
+    ],
+    "correct_answer": "Duckworth-Lewis-Stern"
+  },
+  {
+    "id": 69,
+    "question": "When is the DLS method used?",
+    "options": [
+      "To decide Man of the Match",
+      "To revise targets in rain-affected limited-overs matches",
+      "To measure pitch length",
+      "To rank teams"
+    ],
+    "correct_answer": "To revise targets in rain-affected limited-overs matches"
+  },
+  {
+    "id": 70,
+    "question": "How many days can a standard Test match last?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "correct_answer": "5"
+  },
+  {
+    "id": 71,
+    "question": "What is a draw in Test cricket?",
+    "options": [
+      "Both teams score equal runs",
+      "Match ends without a win after time expires",
+      "Match abandoned before a ball",
+      "One team forfeits"
+    ],
+    "correct_answer": "Match ends without a win after time expires"
+  },
+  {
+    "id": 72,
+    "question": "What is a tie in cricket?",
+    "options": [
+      "Scores finish level with a completed result",
+      "Match abandoned due to rain",
+      "Both captains agree to stop",
+      "No play for 2 days"
+    ],
+    "correct_answer": "Scores finish level with a completed result"
+  },
+  {
+    "id": 73,
+    "question": "Which Indian spinner took all 10 wickets in a Test innings?",
+    "options": [
+      "Harbhajan Singh",
+      "Anil Kumble",
+      "Ravichandran Ashwin",
+      "Bishan Singh Bedi"
+    ],
+    "correct_answer": "Anil Kumble"
+  },
+  {
+    "id": 74,
+    "question": "Against which team did Anil Kumble take 10 wickets in an innings?",
+    "options": [
+      "Australia",
+      "Pakistan",
+      "England",
+      "West Indies"
+    ],
+    "correct_answer": "Pakistan"
+  },
+  {
+    "id": 75,
+    "question": "Who hit the winning six for India in the 2007 T20 World Cup final?",
+    "options": [
+      "Yuvraj Singh",
+      "MS Dhoni",
+      "Gautam Gambhir",
+      "Robin Uthappa"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 76,
+    "question": "Who won the first men's T20 World Cup in 2007?",
+    "options": [
+      "Australia",
+      "Pakistan",
+      "India",
+      "England"
+    ],
+    "correct_answer": "India"
+  },
+  {
+    "id": 77,
+    "question": "Who captained India in the 2007 T20 World Cup?",
+    "options": [
+      "Rahul Dravid",
+      "MS Dhoni",
+      "Sourav Ganguly",
+      "Virender Sehwag"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 78,
+    "question": "Which Australian fast bowler was nicknamed 'Pigeon'?",
+    "options": [
+      "Shane Warne",
+      "Glenn McGrath",
+      "Adam Gilchrist",
+      "Ricky Ponting"
+    ],
+    "correct_answer": "Glenn McGrath"
+  },
+  {
+    "id": 79,
+    "question": "Who is nicknamed 'Punter'?",
+    "options": [
+      "Steve Smith",
+      "Ricky Ponting",
+      "Michael Clarke",
+      "David Warner"
+    ],
+    "correct_answer": "Ricky Ponting"
+  },
+  {
+    "id": 80,
+    "question": "Which England white-ball batter is known for innovative shots?",
+    "options": [
+      "Alastair Cook",
+      "Jos Buttler",
+      "James Anderson",
+      "Stuart Broad"
+    ],
+    "correct_answer": "Jos Buttler"
+  },
+  {
+    "id": 81,
+    "question": "Runs scored off the pad/body when batters run are called?",
+    "options": [
+      "Bye",
+      "Leg-bye",
+      "Wide",
+      "No-ball"
+    ],
+    "correct_answer": "Leg-bye"
+  },
+  {
+    "id": 82,
+    "question": "What are byes?",
+    "options": [
+      "Runs from a wide only",
+      "Runs when the ball misses bat and body and batters run",
+      "Bonus runs for a six",
+      "Penalty runs only"
+    ],
+    "correct_answer": "Runs when the ball misses bat and body and batters run"
+  },
+  {
+    "id": 83,
+    "question": "How many main international cricket formats are there?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct_answer": "3"
+  },
+  {
+    "id": 84,
+    "question": "Eden Gardens is located in which city?",
+    "options": [
+      "Mumbai",
+      "Chennai",
+      "Kolkata",
+      "Delhi"
+    ],
+    "correct_answer": "Kolkata"
+  },
+  {
+    "id": 85,
+    "question": "Wankhede Stadium is located in which city?",
+    "options": [
+      "Delhi",
+      "Mumbai",
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "correct_answer": "Mumbai"
+  },
+  {
+    "id": 86,
+    "question": "M. Chinnaswamy Stadium is in which city?",
+    "options": [
+      "Chennai",
+      "Bengaluru",
+      "Hyderabad",
+      "Pune"
+    ],
+    "correct_answer": "Bengaluru"
+  },
+  {
+    "id": 87,
+    "question": "Which ground is home to RCB in the IPL?",
+    "options": [
+      "Wankhede",
+      "Chepauk",
+      "Chinnaswamy",
+      "Eden Gardens"
+    ],
+    "correct_answer": "Chinnaswamy"
+  },
+  {
+    "id": 88,
+    "question": "MA Chidambaram Stadium (Chepauk) is in which city?",
+    "options": [
+      "Mumbai",
+      "Chennai",
+      "Kolkata",
+      "Ahmedabad"
+    ],
+    "correct_answer": "Chennai"
+  },
+  {
+    "id": 89,
+    "question": "Who is known as 'Hitman' in Indian cricket?",
+    "options": [
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Shikhar Dhawan",
+      "Suryakumar Yadav"
+    ],
+    "correct_answer": "Rohit Sharma"
+  },
+  {
+    "id": 90,
+    "question": "Who is widely nicknamed 'King Kohli'?",
+    "options": [
+      "Rohit Sharma",
+      "Virat Kohli",
+      "KL Rahul",
+      "Shubman Gill"
+    ],
+    "correct_answer": "Virat Kohli"
+  },
+  {
+    "id": 91,
+    "question": "Who scored the most runs in the 2019 Cricket World Cup?",
+    "options": [
+      "Rohit Sharma",
+      "David Warner",
+      "Kane Williamson",
+      "Steve Smith"
+    ],
+    "correct_answer": "Rohit Sharma"
+  },
+  {
+    "id": 92,
+    "question": "Who bowled the 'Ball of the Century' to Mike Gatting?",
+    "options": [
+      "Shane Warne",
+      "Muttiah Muralitharan",
+      "Anil Kumble",
+      "Wasim Akram"
+    ],
+    "correct_answer": "Shane Warne"
+  },
+  {
+    "id": 93,
+    "question": "Shane Warne played for which country?",
+    "options": [
+      "England",
+      "Australia",
+      "New Zealand",
+      "South Africa"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 94,
+    "question": "Kapil Dev was primarily known as what kind of player?",
+    "options": [
+      "Pure batter",
+      "Wicketkeeper",
+      "All-rounder",
+      "Specialist spinner"
+    ],
+    "correct_answer": "All-rounder"
+  },
+  {
+    "id": 95,
+    "question": "What is a nightwatchman in Test cricket?",
+    "options": [
+      "A fielder under lights",
+      "A lower-order batter sent in late in the day",
+      "The umpire at night",
+      "A substitute fielder"
+    ],
+    "correct_answer": "A lower-order batter sent in late in the day"
+  },
+  {
+    "id": 96,
+    "question": "What is the 'silly point' position?",
+    "options": [
+      "A bowling variation",
+      "A close-in fielding position",
+      "A batting shot",
+      "A type of no-ball"
+    ],
+    "correct_answer": "A close-in fielding position"
+  },
+  {
+    "id": 97,
+    "question": "What is a yorker?",
+    "options": [
+      "A ball bouncing twice",
+      "A full delivery aimed at the toes or base of the stumps",
+      "A short ball to the head",
+      "A spinning delivery only"
+    ],
+    "correct_answer": "A full delivery aimed at the toes or base of the stumps"
+  },
+  {
+    "id": 98,
+    "question": "What is a bouncer?",
+    "options": [
+      "A very full ball",
+      "A short-pitched ball rising towards the batter",
+      "A slow spinner",
+      "A wide delivery"
+    ],
+    "correct_answer": "A short-pitched ball rising towards the batter"
+  },
+  {
+    "id": 99,
+    "question": "What is a googly?",
+    "options": [
+      "A fast yorker",
+      "A leg-spinner's delivery that turns the other way",
+      "A slower ball",
+      "A reverse-swing ball"
+    ],
+    "correct_answer": "A leg-spinner's delivery that turns the other way"
+  },
+  {
+    "id": 100,
+    "question": "What is an off-break?",
+    "options": [
+      "Ball swinging away only",
+      "A spinner turning from off to leg for a right-hander",
+      "A full toss",
+      "A beamer"
+    ],
+    "correct_answer": "A spinner turning from off to leg for a right-hander"
+  },
+  {
+    "id": 101,
+    "question": "What is reverse swing associated with?",
+    "options": [
+      "Only new-ball spin",
+      "Late swing of an older ball",
+      "Only batting technique",
+      "Only fielding"
+    ],
+    "correct_answer": "Late swing of an older ball"
+  },
+  {
+    "id": 102,
+    "question": "Which Pakistani pair popularized reverse swing worldwide?",
+    "options": [
+      "Imran and Miandad",
+      "Wasim Akram and Waqar Younis",
+      "Afridi and Akhtar",
+      "Amir and Asif"
+    ],
+    "correct_answer": "Wasim Akram and Waqar Younis"
+  },
+  {
+    "id": 103,
+    "question": "What colour ball is traditionally used in daytime Tests?",
+    "options": [
+      "White",
+      "Red",
+      "Pink only",
+      "Yellow"
+    ],
+    "correct_answer": "Red"
+  },
+  {
+    "id": 104,
+    "question": "What colour ball is typically used in ODIs?",
+    "options": [
+      "Red",
+      "White",
+      "Pink",
+      "Orange"
+    ],
+    "correct_answer": "White"
+  },
+  {
+    "id": 105,
+    "question": "Pink-ball Tests are mainly designed for what?",
+    "options": [
+      "Day-night Test matches",
+      "Women's cricket only",
+      "T20 cricket",
+      "Indoor cricket"
+    ],
+    "correct_answer": "Day-night Test matches"
+  },
+  {
+    "id": 106,
+    "question": "How many penalty runs are awarded for a basic no-ball extra?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct_answer": "1"
+  },
+  {
+    "id": 107,
+    "question": "If a batter hits a no-ball for four, how many runs are usually added?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_answer": "5"
+  },
+  {
+    "id": 108,
+    "question": "Who won the 2019 men's Cricket World Cup?",
+    "options": [
+      "India",
+      "New Zealand",
+      "England",
+      "Australia"
+    ],
+    "correct_answer": "England"
+  },
+  {
+    "id": 109,
+    "question": "How was the 2019 World Cup final decided after the Super Over tied?",
+    "options": [
+      "Replay next day",
+      "Boundary countback",
+      "Toss",
+      "Net run rate"
+    ],
+    "correct_answer": "Boundary countback"
+  },
+  {
+    "id": 110,
+    "question": "Who won the 2023 men's Cricket World Cup?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "South Africa"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 111,
+    "question": "Where was the 2023 World Cup final played?",
+    "options": [
+      "Wankhede Stadium",
+      "Eden Gardens",
+      "Narendra Modi Stadium",
+      "MCG"
+    ],
+    "correct_answer": "Narendra Modi Stadium"
+  },
+  {
+    "id": 112,
+    "question": "Narendra Modi Stadium is in which city?",
+    "options": [
+      "Mumbai",
+      "Ahmedabad",
+      "Delhi",
+      "Lucknow"
+    ],
+    "correct_answer": "Ahmedabad"
+  },
+  {
+    "id": 113,
+    "question": "Who was Player of the Tournament at the 2023 men's World Cup?",
+    "options": [
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Travis Head",
+      "Mohammed Shami"
+    ],
+    "correct_answer": "Virat Kohli"
+  },
+  {
+    "id": 114,
+    "question": "Who captained Australia to the 2023 World Cup title?",
+    "options": [
+      "Steve Smith",
+      "Pat Cummins",
+      "David Warner",
+      "Mitchell Starc"
+    ],
+    "correct_answer": "Pat Cummins"
+  },
+  {
+    "id": 115,
+    "question": "Who hit the winning six for India in the 2011 World Cup final?",
+    "options": [
+      "Gautam Gambhir",
+      "MS Dhoni",
+      "Yuvraj Singh",
+      "Virat Kohli"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 116,
+    "question": "Against which country did India play the 2011 World Cup final?",
+    "options": [
+      "Australia",
+      "Pakistan",
+      "Sri Lanka",
+      "England"
+    ],
+    "correct_answer": "Sri Lanka"
+  },
+  {
+    "id": 117,
+    "question": "Who was Sri Lanka's captain in the 2011 World Cup final?",
+    "options": [
+      "Mahela Jayawardene",
+      "Kumar Sangakkara",
+      "Tillakaratne Dilshan",
+      "Lasith Malinga"
+    ],
+    "correct_answer": "Kumar Sangakkara"
+  },
+  {
+    "id": 118,
+    "question": "Which West Indian is famous for aggressive opening and T20 six-hitting?",
+    "options": [
+      "Brian Lara",
+      "Chris Gayle",
+      "Shivnarine Chanderpaul",
+      "Jimmy Adams"
+    ],
+    "correct_answer": "Chris Gayle"
+  },
+  {
+    "id": 119,
+    "question": "Brian Lara played for which team?",
+    "options": [
+      "Australia",
+      "West Indies",
+      "England",
+      "South Africa"
+    ],
+    "correct_answer": "West Indies"
+  },
+  {
+    "id": 120,
+    "question": "Brian Lara's famous 400* Test innings was against which team?",
+    "options": [
+      "England",
+      "Australia",
+      "India",
+      "South Africa"
+    ],
+    "correct_answer": "England"
+  },
+  {
+    "id": 121,
+    "question": "Who scored 380 in a Test innings and briefly held the record?",
+    "options": [
+      "Brian Lara",
+      "Matthew Hayden",
+      "Virender Sehwag",
+      "Mahela Jayawardene"
+    ],
+    "correct_answer": "Matthew Hayden"
+  },
+  {
+    "id": 122,
+    "question": "Virender Sehwag was famous for which batting style?",
+    "options": [
+      "Ultra-defensive",
+      "Aggressive opening batting",
+      "Only nightwatchman",
+      "Only spin bowling"
+    ],
+    "correct_answer": "Aggressive opening batting"
+  },
+  {
+    "id": 123,
+    "question": "What does ODI stand for?",
+    "options": [
+      "One Day International",
+      "Official Daily Innings",
+      "Over Delivery Index",
+      "Open Day Invitation"
+    ],
+    "correct_answer": "One Day International"
+  },
+  {
+    "id": 124,
+    "question": "What does T20 stand for?",
+    "options": [
+      "Twenty20",
+      "Test 20",
+      "Top 20",
+      "Team 20"
+    ],
+    "correct_answer": "Twenty20"
+  },
+  {
+    "id": 125,
+    "question": "In which city is the Melbourne Cricket Ground (MCG)?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth"
+    ],
+    "correct_answer": "Melbourne"
+  },
+  {
+    "id": 126,
+    "question": "Which Australian ground is nicknamed the 'G'?",
+    "options": [
+      "SCG",
+      "MCG",
+      "Gabba",
+      "WACA"
+    ],
+    "correct_answer": "MCG"
+  },
+  {
+    "id": 127,
+    "question": "The Gabba is located in which city?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Adelaide"
+    ],
+    "correct_answer": "Brisbane"
+  },
+  {
+    "id": 128,
+    "question": "What is a beamer in cricket?",
+    "options": [
+      "A legal yorker",
+      "A full toss aimed at the batter's head or upper body",
+      "A spinning delivery",
+      "A wide outside leg"
+    ],
+    "correct_answer": "A full toss aimed at the batter's head or upper body"
+  },
+  {
+    "id": 129,
+    "question": "What is a full toss?",
+    "options": [
+      "A bouncing bouncer",
+      "A delivery that reaches the batter without bouncing",
+      "A wide ball",
+      "A no-ball only"
+    ],
+    "correct_answer": "A delivery that reaches the batter without bouncing"
+  },
+  {
+    "id": 130,
+    "question": "What is the crease marking the safe batting ground called?",
+    "options": [
+      "Bowling crease",
+      "Popping crease",
+      "Return crease",
+      "Wide line"
+    ],
+    "correct_answer": "Popping crease"
+  },
+  {
+    "id": 131,
+    "question": "Who is known as 'Jaddu' in Indian cricket?",
+    "options": [
+      "Jasprit Bumrah",
+      "Ravindra Jadeja",
+      "Ravichandran Ashwin",
+      "Hardik Pandya"
+    ],
+    "correct_answer": "Ravindra Jadeja"
+  },
+  {
+    "id": 132,
+    "question": "Jasprit Bumrah is primarily known as what?",
+    "options": [
+      "Opening batter",
+      "Fast bowler",
+      "Wicketkeeper",
+      "Leg spinner"
+    ],
+    "correct_answer": "Fast bowler"
+  },
+  {
+    "id": 133,
+    "question": "What is Bumrah especially famous for?",
+    "options": [
+      "Long run-up only",
+      "Unorthodox action and deadly yorkers",
+      "Only off-spin",
+      "Only batting"
+    ],
+    "correct_answer": "Unorthodox action and deadly yorkers"
+  },
+  {
+    "id": 134,
+    "question": "Who is nicknamed 'Gabbar' among Indian cricketers?",
+    "options": [
+      "Virat Kohli",
+      "Shikhar Dhawan",
+      "Rohit Sharma",
+      "KL Rahul"
+    ],
+    "correct_answer": "Shikhar Dhawan"
+  },
+  {
+    "id": 135,
+    "question": "Suryakumar Yadav is especially famous in which format?",
+    "options": [
+      "Only Tests",
+      "T20 cricket",
+      "Only first-class",
+      "Umpiring"
+    ],
+    "correct_answer": "T20 cricket"
+  },
+  {
+    "id": 136,
+    "question": "Who won the first IPL title in 2008?",
+    "options": [
+      "Mumbai Indians",
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Kolkata Knight Riders"
+    ],
+    "correct_answer": "Rajasthan Royals"
+  },
+  {
+    "id": 137,
+    "question": "Who captained Rajasthan Royals to the 2008 IPL title?",
+    "options": [
+      "MS Dhoni",
+      "Shane Warne",
+      "Ricky Ponting",
+      "Rahul Dravid"
+    ],
+    "correct_answer": "Shane Warne"
+  },
+  {
+    "id": 138,
+    "question": "Which IPL team is based in Kolkata?",
+    "options": [
+      "MI",
+      "CSK",
+      "KKR",
+      "SRH"
+    ],
+    "correct_answer": "KKR"
+  },
+  {
+    "id": 139,
+    "question": "What does KKR stand for?",
+    "options": [
+      "Kolkata Knight Riders",
+      "Kerala Knight Riders",
+      "Kanpur Knight Riders",
+      "Kashmir Knight Riders"
+    ],
+    "correct_answer": "Kolkata Knight Riders"
+  },
+  {
+    "id": 140,
+    "question": "What does SRH stand for in the IPL?",
+    "options": [
+      "Sunrisers Hyderabad",
+      "Super Riders Hyderabad",
+      "Southern Royals Hyderabad",
+      "Star Riders Hyderabad"
+    ],
+    "correct_answer": "Sunrisers Hyderabad"
+  },
+  {
+    "id": 141,
+    "question": "Which IPL team is famous for wearing yellow jerseys?",
+    "options": [
+      "MI",
+      "CSK",
+      "RCB",
+      "DC"
+    ],
+    "correct_answer": "CSK"
+  },
+  {
+    "id": 142,
+    "question": "Virat Kohli has been long associated with which IPL franchise?",
+    "options": [
+      "MI",
+      "CSK",
+      "RCB",
+      "KKR"
+    ],
+    "correct_answer": "RCB"
+  },
+  {
+    "id": 143,
+    "question": "What does RCB stand for?",
+    "options": [
+      "Royal Challengers Bengaluru",
+      "Rising Champions Bangalore",
+      "Red City Boys",
+      "Royal Cricket Board"
+    ],
+    "correct_answer": "Royal Challengers Bengaluru"
+  },
+  {
+    "id": 144,
+    "question": "MS Dhoni has been the iconic leader of which IPL team?",
+    "options": [
+      "MI",
+      "CSK",
+      "KKR",
+      "RR"
+    ],
+    "correct_answer": "CSK"
+  },
+  {
+    "id": 145,
+    "question": "Who is known as the 'Turbanator'?",
+    "options": [
+      "Harbhajan Singh",
+      "Anil Kumble",
+      "Navjot Sidhu",
+      "Yuvraj Singh"
+    ],
+    "correct_answer": "Harbhajan Singh"
+  },
+  {
+    "id": 146,
+    "question": "Who took a hat-trick for India in the 2003 World Cup?",
+    "options": [
+      "Zaheer Khan",
+      "Harbhajan Singh",
+      "Ashish Nehra",
+      "Javagal Srinath"
+    ],
+    "correct_answer": "Harbhajan Singh"
+  },
+  {
+    "id": 147,
+    "question": "Who was India's coach during the 2011 World Cup win?",
+    "options": [
+      "Greg Chappell",
+      "Gary Kirsten",
+      "Ravi Shastri",
+      "John Wright"
+    ],
+    "correct_answer": "Gary Kirsten"
+  },
+  {
+    "id": 148,
+    "question": "Who captained India to the 2024 men's T20 World Cup title?",
+    "options": [
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Hardik Pandya",
+      "KL Rahul"
+    ],
+    "correct_answer": "Rohit Sharma"
+  },
+  {
+    "id": 149,
+    "question": "Who won the 2024 men's T20 World Cup?",
+    "options": [
+      "Australia",
+      "England",
+      "India",
+      "South Africa"
+    ],
+    "correct_answer": "India"
+  },
+  {
+    "id": 150,
+    "question": "Against whom did India play the 2024 T20 World Cup final?",
+    "options": [
+      "England",
+      "Australia",
+      "South Africa",
+      "New Zealand"
+    ],
+    "correct_answer": "South Africa"
+  },
+  {
+    "id": 151,
+    "question": "Who was Player of the Match in the 2024 T20 World Cup final?",
+    "options": [
+      "Rohit Sharma",
+      "Virat Kohli",
+      "Hardik Pandya",
+      "Jasprit Bumrah"
+    ],
+    "correct_answer": "Virat Kohli"
+  },
+  {
+    "id": 152,
+    "question": "Hardik Pandya is best described as what type of player?",
+    "options": [
+      "Specialist keeper",
+      "All-rounder",
+      "Pure opener only",
+      "Umpire"
+    ],
+    "correct_answer": "All-rounder"
+  },
+  {
+    "id": 153,
+    "question": "What is a run-out?",
+    "options": [
+      "Bowled by a spinner",
+      "Dismissed while attempting a run when the wicket is put down",
+      "Caught behind",
+      "LBW only"
+    ],
+    "correct_answer": "Dismissed while attempting a run when the wicket is put down"
+  },
+  {
+    "id": 154,
+    "question": "What is stumped?",
+    "options": [
+      "Run out at non-striker end only",
+      "Out when the keeper breaks the wicket with the batter out of crease",
+      "Bowled",
+      "Hit wicket only"
+    ],
+    "correct_answer": "Out when the keeper breaks the wicket with the batter out of crease"
+  },
+  {
+    "id": 155,
+    "question": "What is 'hit wicket'?",
+    "options": [
+      "Hitting the ball twice",
+      "Batter breaks their own wicket while playing or setting off",
+      "Keeper appeal",
+      "No-ball"
+    ],
+    "correct_answer": "Batter breaks their own wicket while playing or setting off"
+  },
+  {
+    "id": 156,
+    "question": "How many common modes of dismissal are usually taught in basics?",
+    "options": [
+      "5",
+      "10",
+      "11",
+      "15"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "id": 157,
+    "question": "Who scored three double centuries in ODI cricket?",
+    "options": [
+      "Sachin Tendulkar",
+      "Rohit Sharma",
+      "Chris Gayle",
+      "Martin Guptill"
+    ],
+    "correct_answer": "Rohit Sharma"
+  },
+  {
+    "id": 158,
+    "question": "Against which team did Sachin Tendulkar score his ODI double hundred?",
+    "options": [
+      "Australia",
+      "South Africa",
+      "England",
+      "Pakistan"
+    ],
+    "correct_answer": "South Africa"
+  },
+  {
+    "id": 159,
+    "question": "In which city did Sachin score his ODI 200*?",
+    "options": [
+      "Mumbai",
+      "Gwalior",
+      "Kolkata",
+      "Chennai"
+    ],
+    "correct_answer": "Gwalior"
+  },
+  {
+    "id": 160,
+    "question": "Who was the first Indian to take a Test hat-trick?",
+    "options": [
+      "Kapil Dev",
+      "Harbhajan Singh",
+      "Irfan Pathan",
+      "Jasprit Bumrah"
+    ],
+    "correct_answer": "Harbhajan Singh"
+  },
+  {
+    "id": 161,
+    "question": "Irfan Pathan took a famous Test hat-trick against which team?",
+    "options": [
+      "Australia",
+      "Pakistan",
+      "England",
+      "Sri Lanka"
+    ],
+    "correct_answer": "Pakistan"
+  },
+  {
+    "id": 162,
+    "question": "Which Sri Lankan spinner is famous for a unique action and huge wicket haul?",
+    "options": [
+      "Rangana Herath",
+      "Muttiah Muralitharan",
+      "Ajantha Mendis",
+      "Dilruwan Perera"
+    ],
+    "correct_answer": "Muttiah Muralitharan"
+  },
+  {
+    "id": 163,
+    "question": "What is Ajantha Mendis famous for innovating?",
+    "options": [
+      "Knuckleball only",
+      "Carrom ball",
+      "Underarm bowling",
+      "Bodyline"
+    ],
+    "correct_answer": "Carrom ball"
+  },
+  {
+    "id": 164,
+    "question": "What was Bodyline bowling?",
+    "options": [
+      "Only spin bowling",
+      "A controversial short-pitched tactic in the 1930s Ashes",
+      "Only yorkers",
+      "Only slow bouncers"
+    ],
+    "correct_answer": "A controversial short-pitched tactic in the 1930s Ashes"
+  },
+  {
+    "id": 165,
+    "question": "Who captained England during the Bodyline series?",
+    "options": [
+      "Don Bradman",
+      "Douglas Jardine",
+      "W.G. Grace",
+      "Len Hutton"
+    ],
+    "correct_answer": "Douglas Jardine"
+  },
+  {
+    "id": 166,
+    "question": "Don Bradman played for which country?",
+    "options": [
+      "England",
+      "Australia",
+      "South Africa",
+      "New Zealand"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 167,
+    "question": "Who is widely regarded as the greatest Test batter of all time?",
+    "options": [
+      "Brian Lara",
+      "Don Bradman",
+      "Virat Kohli",
+      "Sachin Tendulkar"
+    ],
+    "correct_answer": "Don Bradman"
+  },
+  {
+    "id": 168,
+    "question": "What is the ICC Champions Trophy?",
+    "options": [
+      "A T20-only league",
+      "An ICC ODI tournament among top teams",
+      "A Test championship final only",
+      "A domestic Indian tournament"
+    ],
+    "correct_answer": "An ICC ODI tournament among top teams"
+  },
+  {
+    "id": 169,
+    "question": "Who won the ICC Champions Trophy in 2013?",
+    "options": [
+      "India",
+      "England",
+      "Australia",
+      "South Africa"
+    ],
+    "correct_answer": "India"
+  },
+  {
+    "id": 170,
+    "question": "Who won the ICC Champions Trophy in 2017?",
+    "options": [
+      "India",
+      "Pakistan",
+      "England",
+      "Australia"
+    ],
+    "correct_answer": "Pakistan"
+  },
+  {
+    "id": 171,
+    "question": "Where was the 2017 Champions Trophy final held?",
+    "options": [
+      "Lords",
+      "The Oval",
+      "Edgbaston",
+      "Old Trafford"
+    ],
+    "correct_answer": "The Oval"
+  },
+  {
+    "id": 172,
+    "question": "Who captained Pakistan in the 2017 Champions Trophy?",
+    "options": [
+      "Shahid Afridi",
+      "Sarfaraz Ahmed",
+      "Babar Azam",
+      "Misbah-ul-Haq"
+    ],
+    "correct_answer": "Sarfaraz Ahmed"
+  },
+  {
+    "id": 173,
+    "question": "What is the World Test Championship (WTC)?",
+    "options": [
+      "A T20 league",
+      "An ICC competition for the best Test team over a cycle",
+      "Only Ashes",
+      "Only IPL"
+    ],
+    "correct_answer": "An ICC competition for the best Test team over a cycle"
+  },
+  {
+    "id": 174,
+    "question": "Who won the first World Test Championship final (2021)?",
+    "options": [
+      "India",
+      "New Zealand",
+      "Australia",
+      "England"
+    ],
+    "correct_answer": "New Zealand"
+  },
+  {
+    "id": 175,
+    "question": "Who won the World Test Championship final in 2023?",
+    "options": [
+      "India",
+      "Australia",
+      "England",
+      "South Africa"
+    ],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 176,
+    "question": "Kane Williamson is known for which batting quality?",
+    "options": [
+      "Only wild slogging",
+      "Calm technique and consistency",
+      "Only bowling",
+      "Keeping wickets"
+    ],
+    "correct_answer": "Calm technique and consistency"
+  },
+  {
+    "id": 177,
+    "question": "Steve Smith is particularly known for what?",
+    "options": [
+      "Unorthodox technique and huge Test run-scoring",
+      "Only left-arm spin",
+      "Only keeping",
+      "Only opening bowling"
+    ],
+    "correct_answer": "Unorthodox technique and huge Test run-scoring"
+  },
+  {
+    "id": 178,
+    "question": "Who is James Anderson famous as?",
+    "options": [
+      "Australian spinner",
+      "England's swing bowling great",
+      "Indian opener",
+      "New Zealand keeper"
+    ],
+    "correct_answer": "England's swing bowling great"
+  },
+  {
+    "id": 179,
+    "question": "Stuart Broad played for which country?",
+    "options": [
+      "Australia",
+      "England",
+      "South Africa",
+      "Ireland"
+    ],
+    "correct_answer": "England"
+  },
+  {
+    "id": 180,
+    "question": "Dale Steyn represented which country?",
+    "options": [
+      "Australia",
+      "South Africa",
+      "New Zealand",
+      "England"
+    ],
+    "correct_answer": "South Africa"
+  },
+  {
+    "id": 181,
+    "question": "Jacques Kallis is best known as what?",
+    "options": [
+      "Specialist keeper",
+      "One of cricket's greatest all-rounders",
+      "Only a spinner",
+      "Only a coach"
+    ],
+    "correct_answer": "One of cricket's greatest all-rounders"
+  },
+  {
+    "id": 182,
+    "question": "AB de Villiers played for which country?",
+    "options": [
+      "India",
+      "South Africa",
+      "Australia",
+      "England"
+    ],
+    "correct_answer": "South Africa"
+  },
+  {
+    "id": 183,
+    "question": "Hashim Amla represented which country?",
+    "options": [
+      "Pakistan",
+      "South Africa",
+      "India",
+      "Sri Lanka"
+    ],
+    "correct_answer": "South Africa"
+  },
+  {
+    "id": 184,
+    "question": "Who is known as 'Mr. Cricket'?",
+    "options": [
+      "Michael Clarke",
+      "Mike Hussey",
+      "Michael Vaughan",
+      "Mark Waugh"
+    ],
+    "correct_answer": "Mike Hussey"
+  },
+  {
+    "id": 185,
+    "question": "Adam Gilchrist was famous as what?",
+    "options": [
+      "Opening fast bowler",
+      "Wicketkeeper-batter who transformed the role",
+      "Leg spinner only",
+      "Umpire"
+    ],
+    "correct_answer": "Wicketkeeper-batter who transformed the role"
+  },
+  {
+    "id": 186,
+    "question": "MS Dhoni specialized in which finishing skill?",
+    "options": [
+      "Opening bowling",
+      "Chasing and finishing innings calmly",
+      "Only slip catching",
+      "Only spin"
+    ],
+    "correct_answer": "Chasing and finishing innings calmly"
+  },
+  {
+    "id": 187,
+    "question": "What shot is the 'helicopter shot' associated with?",
+    "options": [
+      "Sachin Tendulkar",
+      "MS Dhoni",
+      "Virender Sehwag",
+      "Rahul Dravid"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 188,
+    "question": "What is net run rate (NRR) used for?",
+    "options": [
+      "Measuring pitch size",
+      "Ranking teams when points are equal",
+      "Counting no-balls only",
+      "Umpire ratings"
+    ],
+    "correct_answer": "Ranking teams when points are equal"
+  },
+  {
+    "id": 189,
+    "question": "What is a Super Over?",
+    "options": [
+      "An extra practice over",
+      "A tiebreaker over in limited-overs cricket",
+      "A powerplay rename",
+      "A Test session"
+    ],
+    "correct_answer": "A tiebreaker over in limited-overs cricket"
+  },
+  {
+    "id": 190,
+    "question": "In T20 cricket, how many overs may one bowler bowl at most?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "correct_answer": "4"
+  },
+  {
+    "id": 191,
+    "question": "In ODI cricket, how many overs may one bowler bowl at most?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "id": 192,
+    "question": "What is the 30-yard circle used for?",
+    "options": [
+      "Pitch length",
+      "Fielding restriction markings",
+      "Boundary measurement only",
+      "Bowling crease"
+    ],
+    "correct_answer": "Fielding restriction markings"
+  },
+  {
+    "id": 193,
+    "question": "Who was the first captain to win World Cup, Champions Trophy and T20 WC with India?",
+    "options": [
+      "Kapil Dev",
+      "MS Dhoni",
+      "Rohit Sharma",
+      "Virat Kohli"
+    ],
+    "correct_answer": "MS Dhoni"
+  },
+  {
+    "id": 194,
+    "question": "Rishabh Pant is primarily a?",
+    "options": [
+      "Fast bowler",
+      "Wicketkeeper-batter",
+      "Off spinner",
+      "Umpire"
+    ],
+    "correct_answer": "Wicketkeeper-batter"
+  },
+  {
+    "id": 195,
+    "question": "KL Rahul has often been used as what for India?",
+    "options": [
+      "Only a specialist spinner",
+      "Top-order batter and sometimes wicketkeeper",
+      "Only a coach",
+      "Only a net bowler"
+    ],
+    "correct_answer": "Top-order batter and sometimes wicketkeeper"
+  },
+  {
+    "id": 196,
+    "question": "Who is Mohammed Shami known as?",
+    "options": [
+      "Opening batter",
+      "Indian fast bowler",
+      "Leg spinner",
+      "Keeper"
+    ],
+    "correct_answer": "Indian fast bowler"
+  },
+  {
+    "id": 197,
+    "question": "Kuldeep Yadav bowls which type of spin primarily?",
+    "options": [
+      "Off-spin",
+      "Left-arm wrist spin",
+      "Medium pace",
+      "Right-arm seam"
+    ],
+    "correct_answer": "Left-arm wrist spin"
+  },
+  {
+    "id": 198,
+    "question": "Yuzvendra Chahal is primarily a?",
+    "options": [
+      "Fast bowler",
+      "Leg-spinner",
+      "Opener",
+      "Keeper"
+    ],
+    "correct_answer": "Leg-spinner"
+  },
+  {
+    "id": 199,
+    "question": "Ravichandran Ashwin is primarily a?",
+    "options": [
+      "Fast bowler",
+      "Off-spinner and lower-order batter",
+      "Opener only",
+      "Keeper"
+    ],
+    "correct_answer": "Off-spinner and lower-order batter"
+  },
+  {
+    "id": 200,
+    "question": "Who was the first Indian bowler to take 600 Test wickets?",
+    "options": [
+      "Kapil Dev",
+      "Anil Kumble",
+      "Harbhajan Singh",
+      "Zaheer Khan"
+    ],
+    "correct_answer": "Anil Kumble"
+  }
+]
